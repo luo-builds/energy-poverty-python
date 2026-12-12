@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the original study when using this analysis."
+title: "Energy poverty in Central Europe: Python replication and diagnostics"
+version: 1.0.0
+date-released: 2026-12-12
+license: MIT
+repository-code: "https://github.com/luo-builds/energy-poverty-python"
+authors:
+  - family-names: Yang
+    given-names: Luo
+references:
+  - type: article
+    title: "Impact of the macroeconomic factors on the level of energy poverty-case of the Czech Republic, Poland and Slovakia"
+    authors:
+      - family-names: Lisicki
+        given-names: Bartłomiej
+      - family-names: Franczak
+        given-names: Iwona
+      - family-names: Sinha
+        given-names: Prity
+      - family-names: Yang
+        given-names: Luo
+    year: 2024
+    doi: 10.34659/eis.2024.90.3.836
