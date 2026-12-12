@@ -32,7 +32,7 @@ The re-estimated Poland specification has an in-sample R² of 0.980. Its electri
 | Slovakia | Exploratory | 0.858 | 1.39 | 2.01 |
 | Pooled | Exploratory | 0.719 | 6.50 | 1.44 |
 
-![Energy poverty trends](results/energy_poverty.png)
+![Energy poverty trends](results/energy_poverty.svg)
 
 A high in-sample fit does not imply reliable prediction: the Poland model underperforms the simple baseline on this small holdout. HC3 inference is also less favorable for several terms than conventional OLS inference. These results are associations, not causal estimates.
 
@@ -53,7 +53,14 @@ python -m pip install -r requirements.txt
 python analysis.py
 ```
 
-The script validates panel keys and writes all generated outputs to `results/`: `model_summary.csv`, `coefficients.csv`, `vif.csv`, `holdout_predictions.csv`, `missingness.csv`, and `energy_poverty.png`.
+The script validates panel keys and writes all generated outputs to `results/`:
+
+- `model_summary.csv`: fit, specification tests, and holdout errors
+- `coefficients.csv`: coefficients plus conventional and HC3 p-values
+- `vif.csv`: variance inflation factors
+- `holdout_predictions.csv`: actual and predicted test-period values
+- `missingness.csv`: missing-value counts
+- `energy_poverty.svg`: descriptive trend chart
 
 ## Data provenance and licensing
 
@@ -78,6 +85,8 @@ Missing values are preserved. No observations were imputed. Some appendix headin
 Generative AI assisted with code review, documentation, repository preparation, and wording. The analysis is deterministic and inspectable; the repository author remains responsible for checking the data, methods, results, citations, and licensing claims. AI assistance did not create or alter observations.
 
 ## Citation
+
+Please cite the original article:
 
 > Lisicki, B., Franczak, I., Sinha, P., & Yang, L. (2024). Impact of the macroeconomic factors on the level of energy poverty—case of the Czech Republic, Poland and Slovakia. *Economics and Environment, 90*(3), 836. https://doi.org/10.34659/eis.2024.90.3.836
 
